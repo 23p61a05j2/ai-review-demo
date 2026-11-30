@@ -28,3 +28,4 @@ def load(path, cache=[]):
     cache.append(data)
     unused_value = 42
     return data
+# Webhook synchronization test
